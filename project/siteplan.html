@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Planning Document | Leaf &amp; Light</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <span class="badge">W05 Website Planning Document</span>
+      <h1>Leaf &amp; Light</h1>
+      <p>Indoor Plant Care &amp; Lighting Helper — Project Blueprint</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="site-name">
+      <h2>Site Name</h2>
+      <p><strong>Leaf &amp; Light</strong> — Chosen because indoor plant success depends on matching the right foliage ("Leaf") to the right window exposure and daily sun ("Light"). The name is clear, memorable, and easy to pair with a simple leaf-and-sunbeam icon.</p>
+      <p>Optional domain availability: <code>leafandlightcare.org</code></p>
+    </section>
+
+    <section id="site-purpose">
+      <h2>Site Purpose</h2>
+      <p>Leaf &amp; Light helps everyday indoor plant owners choose hardy houseplants that match their home's lighting and keep track of care routines. The site provides a window-light guide, a filterable plant directory with watering and care tips, a personal "My Plants" list saved in the browser, and a Care Request / Plant ID form.</p>
+    </section>
+
+    <section id="scenarios">
+      <h2>Scenarios</h2>
+      <ul>
+        <li>Which low- or indirect-light plants can survive in my apartment if I don't have a bright south-facing window?</li>
+        <li>How often should I water a plant based on its light level and pot setup, and how can I save a list of plants I own or want to buy?</li>
+        <li>How can I submit a question or description if my plant leaves are turning yellow and I need help identifying the issue?</li>
+      </ul>
+    </section>
+
+    <section id="color-schema">
+      <h2>Color Schema</h2>
+      <p>This color palette uses earthy botanical greens and warm terracotta accents with high-contrast text backgrounds:</p>
+      <div class="swatches">
+        <div class="swatch">
+          <div class="swatch-color swatch-forest"></div>
+          <div class="swatch-details">
+            <strong>#244734</strong> (Forest Green)<br>
+            Header banner, main headings, primary buttons
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color swatch-terracotta"></div>
+          <div class="swatch-details">
+            <strong>#C8643C</strong> (Terracotta)<br>
+            Accents, section underlines, active filter highlights
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color swatch-cream"></div>
+          <div class="swatch-details">
+            <strong>#FAF8F4</strong> (Warm Cream)<br>
+            Main page background
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color swatch-sage"></div>
+          <div class="swatch-details">
+            <strong>#E9F0EC</strong> (Soft Sage)<br>
+            Callout boxes, code highlights, subtle card tints
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color swatch-charcoal"></div>
+          <div class="swatch-details">
+            <strong>#1F2924</strong> (Deep Charcoal)<br>
+            Body text and high-contrast labels
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="typography">
+      <h2>Typography</h2>
+      <p>Two fonts are used across the site for clear hierarchy and readability:</p>
+      <ul>
+        <li><strong>Lora</strong> (Serif): Used for <code>h1</code>, <code>h2</code>, and <code>h3</code> headings to give a warm, editorial plant-guide feel.</li>
+        <li><strong>Plus Jakarta Sans</strong> (Sans-serif): Used for body paragraphs, navigation links, filter buttons, form controls, and plant care labels for crisp legibility at all screen sizes.</li>
+      </ul>
+      <div class="font-demo">
+        <p class="font-demo-heading">Lora Heading Sample: Bright Indirect Light for Monstera</p>
+        <p class="font-demo-body">Plus Jakarta Sans Body Sample: Check the top two inches of soil before watering.</p>
+      </div>
+    </section>
+
+    <section id="wireframes">
+      <h2>Wireframes</h2>
+      <p>Planned layout structure for the home page (<code>index.html</code>) across mobile and desktop viewports:</p>
+      <div class="wireframes">
+        <div class="wf-panel">
+          <h3>Mobile View (Portrait)</h3>
+          <div class="wf-block">Header: Logo + Menu Toggle</div>
+          <div class="wf-block wf-accent">Hero: Intro + Light Guide CTA</div>
+          <div class="wf-block">Light Level Quick Guide</div>
+          <div class="wf-block">Featured Plant Card 1</div>
+          <div class="wf-block">Featured Plant Card 2</div>
+          <div class="wf-block">My Saved Plants Summary</div>
+          <div class="wf-block">Footer + References Link</div>
+        </div>
+
+        <div class="wf-panel">
+          <h3>Desktop View (Wider Screen)</h3>
+          <div class="wf-block">Header: Logo + Nav (Home, Directory, Care Form)</div>
+          <div class="wf-block wf-accent">Hero Banner: Headline, Lighting Intro &amp; CTA</div>
+          <div class="wf-block">3-Column Light Guide (Low / Indirect / Bright)</div>
+          <div class="wf-cards">
+            <div class="wf-block">Plant Card 1</div>
+            <div class="wf-block">Plant Card 2</div>
+            <div class="wf-block">Plant Card 3</div>
+          </div>
+          <div class="wf-block">Saved Plants / Care Tip Section</div>
+          <div class="wf-block">Footer (Copyright + References Link)</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Leaf &amp; Light | W05 Website Planning Document</p>
+  </footer>
+</body>
+</html>
