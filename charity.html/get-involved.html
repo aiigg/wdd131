@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Volunteer your skills or make a community support pledge with CharityHope.">
+  <meta name="author" content="Godiva Aigbosurea">
+  <title>Get Involved | CharityHope</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/large.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Charity<span>Hope</span></a>
+      <button id="menu-toggle" class="menu-btn" aria-label="Toggle Navigation" aria-expanded="false">&#9776;</button>
+      <nav id="primary-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="get-involved.html" class="active">Get Involved</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="section-header">
+      <h1>Join Our Mission</h1>
+      <p>Register as a field or remote volunteer, or pledge support toward an active community program.</p>
+    </div>
+
+    <div class="involved-layout">
+      <form id="involvement-form" class="styled-form" novalidate>
+        <div class="form-group">
+          <label for="full-name">Full Name *</label>
+          <input type="text" id="full-name" name="fullName" required placeholder="e.g., Amara Okafor">
+          <p class="error-msg" id="name-error" aria-live="polite"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" required placeholder="e.g., amara@example.com">
+          <p class="error-msg" id="email-error" aria-live="polite"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="role-select">How would you like to help? *</label>
+          <select id="role-select" name="role" required>
+            <option value="">-- Choose an option --</option>
+            <option value="Community Volunteer">Community Field Volunteer</option>
+            <option value="Tech & Design Mentor">Tech &amp; Design Mentor</option>
+            <option value="Monthly Donor Pledge">Monthly Donor Pledge</option>
+          </select>
+          <p class="error-msg" id="role-error" aria-live="polite"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="focus-area">Preferred Program Area</label>
+          <select id="focus-area" name="focusArea">
+            <option value="Education">Education &amp; Literacy</option>
+            <option value="Clean Water">Clean Water Access</option>
+            <option value="Healthcare">Rural Healthcare</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Skills or Personal Note</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about your availability or motivation..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit Pledge</button>
+      </form>
+
+      <aside class="submission-panel">
+        <h2>Your Saved Commitment</h2>
+        <div id="pledge-summary" class="summary-box">
+          <p>No commitment recorded yet. Fill out the form to register your interest.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> CharityHope Foundation. All rights reserved.</p>
+      <p><a href="references.html">Image &amp; Content References</a></p>
+    </div>
+  </footer>
+</body>
+</html>
